@@ -248,6 +248,69 @@
             margin-left: 2rem;
             font-weight: 500;
         }
+        
+                /* === GamerPrise L3 Value-Add Footer Bar === */
+        .gp-l3-footer-bar {
+          max-width: 1100px;
+          margin: 0 auto 2.5rem auto;
+          padding: 1.75rem;
+          border-radius: 14px;
+          background: rgba(255, 255, 255, 0.04);
+          border: 1px solid rgba(255, 255, 255, 0.12);
+          text-align: center;
+        }
+        
+        .gp-l3-footer-heading {
+          font-size: 0.85rem;
+          letter-spacing: 0.12em;
+          text-transform: uppercase;
+          opacity: 0.8;
+          margin-bottom: 1.25rem;
+        }
+        
+        .gp-l3-btn-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+          gap: 1rem;
+        }
+        
+        .gp-l3-btn {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          text-align: left;
+          padding: 1.1rem 1.25rem;
+          border-radius: 10px;
+          text-decoration: none;
+          color: inherit;
+          background: rgba(15, 23, 42, 0.75);
+          border: 1px solid rgba(148, 163, 184, 0.25);
+          transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+        }
+        
+        .gp-l3-btn:hover {
+          transform: translateY(-2px);
+          border-color: #38bdf8;
+          box-shadow: 0 6px 20px rgba(56, 189, 248, 0.18);
+        }
+        
+        .gp-l3-btn-title {
+          font-weight: 700;
+          font-size: 1.05rem;
+          margin-bottom: 0.35rem;
+        }
+        
+        .gp-l3-btn-desc {
+          font-size: 0.85rem;
+          line-height: 1.4;
+          opacity: 0.85;
+        }
+        
+        /* Distinct accent borders per card */
+        .gp-btn-security { border-left: 4px solid #f59e0b; }
+        .gp-btn-evaluator { border-left: 4px solid #10b981; }
+        .gp-btn-donations { border-left: 4px solid #8b5cf6; }
+
     </style>
 
     <!-- GamerPrise Universal CTA & Prompt Accordion Styles -->
@@ -842,8 +905,34 @@
     </section>
         
     <footer class="footer">
-        <p>Made for the <strong>innov8tor3/project-engine</strong> community • Simple Google Forms submissions • Real progress, real fun</p>
-        <p style="margin-top: 1rem; font-size: 0.9rem;">Levels 1 &amp; 2 are live. More adventures coming soon.</p>
+        <!-- START: Level 3 Value-Add Footer Actions -->
+        <section class="gp-l3-footer-bar" aria-label="Builder Resources and Support">
+          <div class="gp-l3-footer-heading">⚡ Essential Builder Protocols &amp; Support</div>
+          
+          <div class="gp-l3-btn-grid">
+            <!-- 1. Security Advice (Replace href with ./security-advice.html once migrated from GDrive) -->
+            <a href="YOUR_GDRIVE_SECURITY_DOC_URL" target="_blank" rel="noopener noreferrer" class="gp-l3-btn gp-btn-security">
+              <span class="gp-l3-btn-title">🛡️ Security Advice &amp; Agreement</span>
+              <span class="gp-l3-btn-desc">Security is difficult—step up to the next level. Read the essential bones needed before shipping.</span>
+            </a>
+        
+            <!-- 2. Project Evaluator (GitHub Content Page) -->
+            <a href="https://innov8tor3.github.io/project-engine/gaming/project-evaluator.html" class="gp-l3-btn gp-btn-evaluator">
+              <span class="gp-l3-btn-title">🧭 Project Evaluator</span>
+              <span class="gp-l3-btn-desc">Stress-test your repo's value, readiness, and community impact using the GamerPrise rubric.</span>
+            </a>
+        
+            <!-- 3. Donations (Replace href with ./donations.html once migrated from GDrive) -->
+            <a href="YOUR_GDRIVE_DONATIONS_DOC_URL" target="_blank" rel="noopener noreferrer" class="gp-l3-btn gp-btn-donations">
+              <span class="gp-l3-btn-title">💎 Support &amp; Donations</span>
+              <span class="gp-l3-btn-desc">Fuel the open-source quest—contribute via crypto or fiat to fund builder bounties.</span>
+            </a>
+          </div>
+        </section>
+        <!-- END: Level 3 Value-Add Footer Actions -->
+
+        <p>Made for the <strong>innov8tor3/project-engine</strong> community • Simple proven tech submissions • Real progress, real fun</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Levels 1, 2 &amp; 3 are live. More adventures coming soon.</p>
     </footer>
 
     <script>
